@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsClay: string
 {
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:a-arrow-down */
+    case AArrowDown = 'withicons-clay:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:a-arrow-up */
+    case AArrowUp = 'withicons-clay:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:a-large-small */
     case ALargeSmall = 'withicons-clay:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:abacus */
+    case Abacus = 'withicons-clay:abacus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:accessibility */
     case Accessibility = 'withicons-clay:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:alarm-clock-off */
     case AlarmClockOff = 'withicons-clay:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-clay:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:alert-circle */
     case AlertCircle = 'withicons-clay:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:angry */
     case Angry = 'withicons-clay:angry';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ant */
+    case Ant = 'withicons-clay:ant';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:aperture */
     case Aperture = 'withicons-clay:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:armchair */
     case Armchair = 'withicons-clay:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-big-down */
+    case ArrowBigDown = 'withicons-clay:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-big-left */
+    case ArrowBigLeft = 'withicons-clay:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-big-right */
+    case ArrowBigRight = 'withicons-clay:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-big-up */
     case ArrowBigUp = 'withicons-clay:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-clay:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-down-up */
+    case ArrowDownUp = 'withicons-clay:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-left */
     case ArrowLeft = 'withicons-clay:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-right */
     case ArrowRight = 'withicons-clay:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-right-left */
+    case ArrowRightLeft = 'withicons-clay:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-clay:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-clay:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:avocado */
+    case Avocado = 'withicons-clay:avocado';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:award */
     case Award = 'withicons-clay:award';
 
@@ -298,14 +331,26 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-clay:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-help */
+    case BadgeHelp = 'withicons-clay:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-info */
     case BadgeInfo = 'withicons-clay:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-minus */
+    case BadgeMinus = 'withicons-clay:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-percent */
     case BadgePercent = 'withicons-clay:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-plus */
+    case BadgePlus = 'withicons-clay:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:badge-x */
     case BadgeX = 'withicons-clay:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:baggage-claim */
+    case BaggageClaim = 'withicons-clay:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:baguette */
     case Baguette = 'withicons-clay:baguette';
@@ -327,6 +372,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:banknote */
     case Banknote = 'withicons-clay:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-clay:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:barcode */
     case Barcode = 'withicons-clay:barcode';
@@ -363,6 +411,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bed */
     case Bed = 'withicons-clay:bed';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bed-double */
+    case BedDouble = 'withicons-clay:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bed-single */
+    case BedSingle = 'withicons-clay:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bee */
     case Bee = 'withicons-clay:bee';
@@ -412,11 +466,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:black-cat */
     case BlackCat = 'withicons-clay:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:blinds */
+    case Blinds = 'withicons-clay:blinds';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:blocks */
     case Blocks = 'withicons-clay:blocks';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bluetooth */
     case Bluetooth = 'withicons-clay:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bluetooth-connected */
+    case BluetoothConnected = 'withicons-clay:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bluetooth-off */
     case BluetoothOff = 'withicons-clay:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:book */
     case Book = 'withicons-clay:book';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:book-heart */
+    case BookHeart = 'withicons-clay:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:book-marked */
     case BookMarked = 'withicons-clay:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:boxes */
     case Boxes = 'withicons-clay:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:boxing-glove */
+    case BoxingGlove = 'withicons-clay:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:braces */
     case Braces = 'withicons-clay:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:briefcase-medical */
     case BriefcaseMedical = 'withicons-clay:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:bring-to-front */
+    case BringToFront = 'withicons-clay:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:broom */
     case Broom = 'withicons-clay:broom';
@@ -517,11 +586,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cable */
     case Cable = 'withicons-clay:cable';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cable-car */
+    case CableCar = 'withicons-clay:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cactus */
     case Cactus = 'withicons-clay:cactus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cake */
     case Cake = 'withicons-clay:cake';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cake-slice */
+    case CakeSlice = 'withicons-clay:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calculator */
     case Calculator = 'withicons-clay:calculator';
@@ -535,8 +610,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-clock */
     case CalendarClock = 'withicons-clay:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-cog */
+    case CalendarCog = 'withicons-clay:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-dates */
+    case CalendarDates = 'withicons-clay:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-days */
     case CalendarDays = 'withicons-clay:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-fold */
+    case CalendarFold = 'withicons-clay:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:calendar-heart */
     case CalendarHeart = 'withicons-clay:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:camera-off */
     case CameraOff = 'withicons-clay:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:camera-plus */
+    case CameraPlus = 'withicons-clay:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:candy */
     case Candy = 'withicons-clay:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:car-front */
     case CarFront = 'withicons-clay:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:caravan */
+    case Caravan = 'withicons-clay:caravan';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:carrot */
     case Carrot = 'withicons-clay:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cash-register */
     case CashRegister = 'withicons-clay:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cassette-tape */
+    case CassetteTape = 'withicons-clay:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cast */
     case Cast = 'withicons-clay:cast';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:castle */
+    case Castle = 'withicons-clay:castle';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cat */
     case Cat = 'withicons-clay:cat';
@@ -634,6 +730,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-clay:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-bubble */
+    case ChartBubble = 'withicons-clay:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-candlestick */
     case ChartCandlestick = 'withicons-clay:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-gantt */
     case ChartGantt = 'withicons-clay:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-histogram */
+    case ChartHistogram = 'withicons-clay:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-line */
     case ChartLine = 'withicons-clay:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-pie */
     case ChartPie = 'withicons-clay:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-radar */
+    case ChartRadar = 'withicons-clay:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-scatter */
     case ChartScatter = 'withicons-clay:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-spline */
     case ChartSpline = 'withicons-clay:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-treemap */
+    case ChartTreemap = 'withicons-clay:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chart-waterfall */
+    case ChartWaterfall = 'withicons-clay:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:check */
     case Check = 'withicons-clay:check';
@@ -717,6 +828,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chevrons-up-down */
     case ChevronsUpDown = 'withicons-clay:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chili */
+    case Chili = 'withicons-clay:chili';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:chinese-knot */
     case ChineseKnot = 'withicons-clay:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:clock-check */
     case ClockCheck = 'withicons-clay:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:clock-plus */
+    case ClockPlus = 'withicons-clay:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:close */
     case Close = 'withicons-clay:close';
 
@@ -853,8 +970,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cloud-lightning */
     case CloudLightning = 'withicons-clay:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cloud-lock */
+    case CloudLock = 'withicons-clay:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cloud-moon */
     case CloudMoon = 'withicons-clay:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-clay:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cloud-off */
     case CloudOff = 'withicons-clay:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:contact */
     case Contact = 'withicons-clay:contact';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:contact-round */
+    case ContactRound = 'withicons-clay:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:contactless */
     case Contactless = 'withicons-clay:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:copy-check */
     case CopyCheck = 'withicons-clay:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:copy-plus */
+    case CopyPlus = 'withicons-clay:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:corner-down-left */
     case CornerDownLeft = 'withicons-clay:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:corner-up-right */
     case CornerUpRight = 'withicons-clay:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cow */
+    case Cow = 'withicons-clay:cow';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:cpu */
     case Cpu = 'withicons-clay:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:crown */
     case Crown = 'withicons-clay:crown';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:crutch */
+    case Crutch = 'withicons-clay:crutch';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:crystal-ball */
     case CrystalBall = 'withicons-clay:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:dollar-sign */
     case DollarSign = 'withicons-clay:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:dolphin */
+    case Dolphin = 'withicons-clay:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:donut */
     case Donut = 'withicons-clay:donut';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:door-closed */
     case DoorClosed = 'withicons-clay:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:door-lock */
+    case DoorLock = 'withicons-clay:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:door-open */
     case DoorOpen = 'withicons-clay:door-open';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:download */
     case Download = 'withicons-clay:download';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:drafting-compass */
+    case DraftingCompass = 'withicons-clay:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:drag-handle */
     case DragHandle = 'withicons-clay:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:droplet */
     case Droplet = 'withicons-clay:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:droplet-off */
+    case DropletOff = 'withicons-clay:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:droplets */
     case Droplets = 'withicons-clay:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:egg */
     case Egg = 'withicons-clay:egg';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:egg-fried */
+    case EggFried = 'withicons-clay:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:elephant */
+    case Elephant = 'withicons-clay:elephant';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:eraser */
     case Eraser = 'withicons-clay:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:fence */
     case Fence = 'withicons-clay:fence';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ferris-wheel */
+    case FerrisWheel = 'withicons-clay:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file */
     case File = 'withicons-clay:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-audio */
     case FileAudio = 'withicons-clay:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-badge */
+    case FileBadge = 'withicons-clay:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-box */
+    case FileBox = 'withicons-clay:file-box';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-chart */
     case FileChart = 'withicons-clay:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-down */
     case FileDown = 'withicons-clay:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-heart */
+    case FileHeart = 'withicons-clay:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-image */
     case FileImage = 'withicons-clay:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-json */
     case FileJson = 'withicons-clay:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-key */
+    case FileKey = 'withicons-clay:file-key';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-lock */
     case FileLock = 'withicons-clay:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-question */
     case FileQuestion = 'withicons-clay:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-scan */
+    case FileScan = 'withicons-clay:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-search */
     case FileSearch = 'withicons-clay:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-signature */
+    case FileSignature = 'withicons-clay:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-spreadsheet */
     case FileSpreadsheet = 'withicons-clay:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-symlink */
+    case FileSymlink = 'withicons-clay:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-terminal */
+    case FileTerminal = 'withicons-clay:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-text */
     case FileText = 'withicons-clay:file-text';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-up */
     case FileUp = 'withicons-clay:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-user */
+    case FileUser = 'withicons-clay:file-user';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:file-video */
     case FileVideo = 'withicons-clay:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:fingerprint */
     case Fingerprint = 'withicons-clay:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:fire-extinguisher */
+    case FireExtinguisher = 'withicons-clay:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:firecracker */
     case Firecracker = 'withicons-clay:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:fish */
     case Fish = 'withicons-clay:fish';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:fishing-rod */
+    case FishingRod = 'withicons-clay:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flag */
     case Flag = 'withicons-clay:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flask-conical */
     case FlaskConical = 'withicons-clay:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flask-round */
+    case FlaskRound = 'withicons-clay:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flip-horizontal */
     case FlipHorizontal = 'withicons-clay:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flower */
     case Flower = 'withicons-clay:flower';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:flower-2 */
+    case Flower_2 = 'withicons-clay:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder */
     case Folder = 'withicons-clay:folder';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-archive */
+    case FolderArchive = 'withicons-clay:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-check */
     case FolderCheck = 'withicons-clay:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-closed */
+    case FolderClosed = 'withicons-clay:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-code */
+    case FolderCode = 'withicons-clay:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-cog */
+    case FolderCog = 'withicons-clay:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-down */
     case FolderDown = 'withicons-clay:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-git */
+    case FolderGit = 'withicons-clay:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-heart */
+    case FolderHeart = 'withicons-clay:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-input */
+    case FolderInput = 'withicons-clay:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-kanban */
+    case FolderKanban = 'withicons-clay:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-key */
+    case FolderKey = 'withicons-clay:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-lock */
     case FolderLock = 'withicons-clay:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-open */
     case FolderOpen = 'withicons-clay:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-output */
+    case FolderOutput = 'withicons-clay:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-pen */
+    case FolderPen = 'withicons-clay:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-plus */
     case FolderPlus = 'withicons-clay:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-search */
     case FolderSearch = 'withicons-clay:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-sync */
+    case FolderSync = 'withicons-clay:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:folder-tree */
     case FolderTree = 'withicons-clay:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:footprints */
     case Footprints = 'withicons-clay:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:forklift */
+    case Forklift = 'withicons-clay:forklift';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:forward */
     case Forward = 'withicons-clay:forward';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:french-fries */
+    case FrenchFries = 'withicons-clay:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:frown */
     case Frown = 'withicons-clay:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:git-branch-plus */
     case GitBranchPlus = 'withicons-clay:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:git-cherry-pick */
+    case GitCherryPick = 'withicons-clay:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:git-commit */
     case GitCommit = 'withicons-clay:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:grid-2x2 */
     case Grid_2x2 = 'withicons-clay:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:grid-3x3 */
+    case Grid_3x3 = 'withicons-clay:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:grip-horizontal */
     case GripHorizontal = 'withicons-clay:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:gulal */
     case Gulal = 'withicons-clay:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ham */
+    case Ham = 'withicons-clay:ham';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hammer */
     case Hammer = 'withicons-clay:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-coins */
     case HandCoins = 'withicons-clay:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-grab */
+    case HandGrab = 'withicons-clay:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-heart */
     case HandHeart = 'withicons-clay:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-helping */
+    case HandHelping = 'withicons-clay:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-metal */
+    case HandMetal = 'withicons-clay:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hand-sanitizer */
+    case HandSanitizer = 'withicons-clay:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:handshake */
     case Handshake = 'withicons-clay:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:heading-3 */
     case Heading_3 = 'withicons-clay:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:heading-4 */
+    case Heading_4 = 'withicons-clay:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:headphones */
     case Headphones = 'withicons-clay:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:history */
     case History = 'withicons-clay:history';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hockey */
+    case Hockey = 'withicons-clay:hockey';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:holi-splash */
     case HoliSplash = 'withicons-clay:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hospital */
     case Hospital = 'withicons-clay:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hospital-bed */
+    case HospitalBed = 'withicons-clay:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hot-cocoa */
     case HotCocoa = 'withicons-clay:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hot-dog */
+    case HotDog = 'withicons-clay:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:hotel */
     case Hotel = 'withicons-clay:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ice-cream */
     case IceCream = 'withicons-clay:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-clay:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:id-card */
     case IdCard = 'withicons-clay:id-card';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image */
     case Image = 'withicons-clay:image';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-down */
+    case ImageDown = 'withicons-clay:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-minus */
+    case ImageMinus = 'withicons-clay:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-off */
     case ImageOff = 'withicons-clay:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-play */
+    case ImagePlay = 'withicons-clay:image-play';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-plus */
     case ImagePlus = 'withicons-clay:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-sparkles */
     case ImageSparkles = 'withicons-clay:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:image-up */
+    case ImageUp = 'withicons-clay:image-up';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:images */
     case Images = 'withicons-clay:images';
@@ -1537,6 +1822,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:info-circle */
     case InfoCircle = 'withicons-clay:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:iron */
+    case Iron = 'withicons-clay:iron';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:italic */
     case Italic = 'withicons-clay:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:kanban */
     case Kanban = 'withicons-clay:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:kayak */
+    case Kayak = 'withicons-clay:kayak';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:key */
     case Key = 'withicons-clay:key';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:key-round */
     case KeyRound = 'withicons-clay:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:key-square */
+    case KeySquare = 'withicons-clay:key-square';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:keyboard */
     case Keyboard = 'withicons-clay:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:keyboard-off */
+    case KeyboardOff = 'withicons-clay:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:kite */
     case Kite = 'withicons-clay:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:laddoo */
     case Laddoo = 'withicons-clay:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ladybug */
+    case Ladybug = 'withicons-clay:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lamp */
     case Lamp = 'withicons-clay:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lamp-ceiling */
+    case LampCeiling = 'withicons-clay:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lamp-desk */
     case LampDesk = 'withicons-clay:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lamp-floor */
+    case LampFloor = 'withicons-clay:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:landmark */
     case Landmark = 'withicons-clay:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:layout-list */
     case LayoutList = 'withicons-clay:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-clay:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:layout-template */
     case LayoutTemplate = 'withicons-clay:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:leaf */
     case Leaf = 'withicons-clay:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:leafy-green */
+    case LeafyGreen = 'withicons-clay:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:library */
     case Library = 'withicons-clay:library';
@@ -1623,6 +1935,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lightbulb-off */
     case LightbulbOff = 'withicons-clay:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lighthouse */
+    case Lighthouse = 'withicons-clay:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:link */
     case Link = 'withicons-clay:link';
@@ -1639,6 +1954,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-checks */
     case ListChecks = 'withicons-clay:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-collapse */
+    case ListCollapse = 'withicons-clay:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-filter */
     case ListFilter = 'withicons-clay:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-plus */
     case ListPlus = 'withicons-clay:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-start */
+    case ListStart = 'withicons-clay:list-start';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-todo */
     case ListTodo = 'withicons-clay:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-tree */
     case ListTree = 'withicons-clay:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-video */
+    case ListVideo = 'withicons-clay:list-video';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:list-x */
     case ListX = 'withicons-clay:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:loader-circle */
     case LoaderCircle = 'withicons-clay:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-clay:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:locate-fixed */
     case LocateFixed = 'withicons-clay:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lunar-drum */
     case LunarDrum = 'withicons-clay:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:lungs */
+    case Lungs = 'withicons-clay:lungs';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:magnet */
     case Magnet = 'withicons-clay:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:map-pin-check */
     case MapPinCheck = 'withicons-clay:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:map-pin-house */
+    case MapPinHouse = 'withicons-clay:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:map-pin-off */
     case MapPinOff = 'withicons-clay:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:map-pin-plus */
     case MapPinPlus = 'withicons-clay:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:map-pinned */
+    case MapPinned = 'withicons-clay:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:marigold */
     case Marigold = 'withicons-clay:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:megaphone */
     case Megaphone = 'withicons-clay:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:megaphone-off */
+    case MegaphoneOff = 'withicons-clay:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:meh */
     case Meh = 'withicons-clay:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-more */
     case MessageCircleMore = 'withicons-clay:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-off */
+    case MessageCircleOff = 'withicons-clay:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-plus */
     case MessageCirclePlus = 'withicons-clay:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-question */
     case MessageCircleQuestion = 'withicons-clay:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-reply */
+    case MessageCircleReply = 'withicons-clay:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-warning */
+    case MessageCircleWarning = 'withicons-clay:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-circle-x */
+    case MessageCircleX = 'withicons-clay:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square */
     case MessageSquare = 'withicons-clay:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-dot */
     case MessageSquareDot = 'withicons-clay:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-heart */
+    case MessageSquareHeart = 'withicons-clay:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-more */
+    case MessageSquareMore = 'withicons-clay:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-plus */
     case MessageSquarePlus = 'withicons-clay:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-quote */
+    case MessageSquareQuote = 'withicons-clay:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:message-square-text */
     case MessageSquareText = 'withicons-clay:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:messages */
     case Messages = 'withicons-clay:messages';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:messages-square */
+    case MessagesSquare = 'withicons-clay:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:mic-2 */
+    case Mic_2 = 'withicons-clay:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:mic-vocal */
     case MicVocal = 'withicons-clay:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor */
     case Monitor = 'withicons-clay:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor-check */
+    case MonitorCheck = 'withicons-clay:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor-off */
     case MonitorOff = 'withicons-clay:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor-play */
+    case MonitorPlay = 'withicons-clay:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor-smartphone */
     case MonitorSmartphone = 'withicons-clay:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:monitor-speaker */
+    case MonitorSpeaker = 'withicons-clay:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:moon */
     case Moon = 'withicons-clay:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:move */
     case Move = 'withicons-clay:move';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:move-diagonal */
+    case MoveDiagonal = 'withicons-clay:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:mushroom */
     case Mushroom = 'withicons-clay:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:music-note */
     case MusicNote = 'withicons-clay:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:music-off */
+    case MusicOff = 'withicons-clay:music-off';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:navigation */
     case Navigation = 'withicons-clay:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:octagon-x */
     case OctagonX = 'withicons-clay:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:octopus */
+    case Octopus = 'withicons-clay:octopus';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:oven */
     case Oven = 'withicons-clay:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:package-plus */
     case PackagePlus = 'withicons-clay:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:package-search */
+    case PackageSearch = 'withicons-clay:package-search';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:package-x */
     case PackageX = 'withicons-clay:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:panel-bottom */
     case PanelBottom = 'withicons-clay:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:panel-left */
+    case PanelLeft = 'withicons-clay:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:panel-left-close */
     case PanelLeftClose = 'withicons-clay:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:paw-print */
     case PawPrint = 'withicons-clay:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:peach */
+    case Peach = 'withicons-clay:peach';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:peacock-feather */
     case PeacockFeather = 'withicons-clay:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pear */
+    case Pear = 'withicons-clay:pear';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pen-line */
     case PenLine = 'withicons-clay:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pencil */
     case Pencil = 'withicons-clay:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pencil-off */
+    case PencilOff = 'withicons-clay:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pencil-ruler */
     case PencilRuler = 'withicons-clay:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:percent */
     case Percent = 'withicons-clay:percent';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:person-cycling */
+    case PersonCycling = 'withicons-clay:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:person-dancing */
+    case PersonDancing = 'withicons-clay:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:person-running */
     case PersonRunning = 'withicons-clay:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:person-swimming */
     case PersonSwimming = 'withicons-clay:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:person-walking */
+    case PersonWalking = 'withicons-clay:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:phone */
     case Phone = 'withicons-clay:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:phone-outgoing */
     case PhoneOutgoing = 'withicons-clay:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:phone-plus */
+    case PhonePlus = 'withicons-clay:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:piano */
     case Piano = 'withicons-clay:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pin-off */
     case PinOff = 'withicons-clay:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pinata */
+    case Pinata = 'withicons-clay:pinata';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pipette */
     case Pipette = 'withicons-clay:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:plum-blossom */
     case PlumBlossom = 'withicons-clay:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:plumbob */
+    case Plumbob = 'withicons-clay:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:plus */
     case Plus = 'withicons-clay:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:popcorn */
     case Popcorn = 'withicons-clay:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:postcard */
+    case Postcard = 'withicons-clay:postcard';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:potted-plant */
     case PottedPlant = 'withicons-clay:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:presentation */
     case Presentation = 'withicons-clay:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:pretzel */
+    case Pretzel = 'withicons-clay:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:printer */
     case Printer = 'withicons-clay:printer';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:printer-check */
+    case PrinterCheck = 'withicons-clay:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:projector */
     case Projector = 'withicons-clay:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rangoli-pattern */
     case RangoliPattern = 'withicons-clay:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rat */
+    case Rat = 'withicons-clay:rat';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:receipt */
     case Receipt = 'withicons-clay:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:redo */
     case Redo = 'withicons-clay:redo';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:redo-2 */
+    case Redo_2 = 'withicons-clay:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:refresh */
     case Refresh = 'withicons-clay:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rocket */
     case Rocket = 'withicons-clay:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:roller-coaster */
+    case RollerCoaster = 'withicons-clay:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rolling-pin */
     case RollingPin = 'withicons-clay:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rose-bouquet */
     case RoseBouquet = 'withicons-clay:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rotate-3d */
+    case Rotate_3d = 'withicons-clay:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rotate-ccw */
     case RotateCcw = 'withicons-clay:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rss */
     case Rss = 'withicons-clay:rss';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:rugby */
+    case Rugby = 'withicons-clay:rugby';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ruler */
     case Ruler = 'withicons-clay:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:scan-face */
     case ScanFace = 'withicons-clay:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:scan-line */
+    case ScanLine = 'withicons-clay:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:scan-qr-code */
+    case ScanQrCode = 'withicons-clay:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:scan-search */
     case ScanSearch = 'withicons-clay:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:screen-share */
     case ScreenShare = 'withicons-clay:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:screen-share-off */
+    case ScreenShareOff = 'withicons-clay:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:screwdriver */
     case Screwdriver = 'withicons-clay:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:send-horizontal */
     case SendHorizontal = 'withicons-clay:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:send-to-back */
+    case SendToBack = 'withicons-clay:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:server */
     case Server = 'withicons-clay:server';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:server-cog */
     case ServerCog = 'withicons-clay:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:server-crash */
+    case ServerCrash = 'withicons-clay:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:server-off */
     case ServerOff = 'withicons-clay:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shield-alert */
     case ShieldAlert = 'withicons-clay:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shield-ban */
+    case ShieldBan = 'withicons-clay:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shield-check */
     case ShieldCheck = 'withicons-clay:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-clay:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shield-half */
     case ShieldHalf = 'withicons-clay:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shirt */
     case Shirt = 'withicons-clay:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shoe */
+    case Shoe = 'withicons-clay:shoe';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shopping-bag */
     case ShoppingBag = 'withicons-clay:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-clay:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shopping-cart-x */
+    case ShoppingCartX = 'withicons-clay:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shovel */
     case Shovel = 'withicons-clay:shovel';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shower-head */
     case ShowerHead = 'withicons-clay:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shrimp */
+    case Shrimp = 'withicons-clay:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:shuffle */
     case Shuffle = 'withicons-clay:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:signal */
     case Signal = 'withicons-clay:signal';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:signal-high */
+    case SignalHigh = 'withicons-clay:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:signal-zero */
+    case SignalZero = 'withicons-clay:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:signature */
     case Signature = 'withicons-clay:signature';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:signpost */
     case Signpost = 'withicons-clay:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sim-card */
+    case SimCard = 'withicons-clay:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:siren */
     case Siren = 'withicons-clay:siren';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:skateboard */
+    case Skateboard = 'withicons-clay:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:skip-back */
     case SkipBack = 'withicons-clay:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sliders */
     case Sliders = 'withicons-clay:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-clay:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:smartphone */
     case Smartphone = 'withicons-clay:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:smartphone-charging */
     case SmartphoneCharging = 'withicons-clay:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:smartphone-lock */
+    case SmartphoneLock = 'withicons-clay:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:smartphone-message */
     case SmartphoneMessage = 'withicons-clay:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:smile-plus */
     case SmilePlus = 'withicons-clay:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:snail */
+    case Snail = 'withicons-clay:snail';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:snake */
+    case Snake = 'withicons-clay:snake';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:snow-globe */
     case SnowGlobe = 'withicons-clay:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:snowboard */
+    case Snowboard = 'withicons-clay:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:snowflake */
     case Snowflake = 'withicons-clay:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:split */
     case Split = 'withicons-clay:split';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:spray-can */
+    case SprayCan = 'withicons-clay:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sprout */
     case Sprout = 'withicons-clay:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-minus */
     case SquareMinus = 'withicons-clay:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-play */
+    case SquarePlay = 'withicons-clay:square-play';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-plus */
     case SquarePlus = 'withicons-clay:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-clay:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-terminal */
     case SquareTerminal = 'withicons-clay:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:square-x */
     case SquareX = 'withicons-clay:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:squirrel */
+    case Squirrel = 'withicons-clay:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:stamp */
     case Stamp = 'withicons-clay:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sun-moon */
     case SunMoon = 'withicons-clay:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sun-snow */
+    case SunSnow = 'withicons-clay:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:sunrise */
     case Sunrise = 'withicons-clay:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:superscript */
     case Superscript = 'withicons-clay:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:surfboard */
+    case Surfboard = 'withicons-clay:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:surprised */
     case Surprised = 'withicons-clay:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tablet */
     case Tablet = 'withicons-clay:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tablet-smartphone */
+    case TabletSmartphone = 'withicons-clay:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:taco */
+    case Taco = 'withicons-clay:taco';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tag */
     case Tag = 'withicons-clay:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:text-cursor-input */
     case TextCursorInput = 'withicons-clay:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:text-quote */
+    case TextQuote = 'withicons-clay:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:text-search */
     case TextSearch = 'withicons-clay:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ticket */
     case Ticket = 'withicons-clay:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ticket-check */
+    case TicketCheck = 'withicons-clay:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ticket-percent */
     case TicketPercent = 'withicons-clay:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tickets-plane */
+    case TicketsPlane = 'withicons-clay:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:timer */
     case Timer = 'withicons-clay:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:timer-reset */
     case TimerReset = 'withicons-clay:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:toaster */
+    case Toaster = 'withicons-clay:toaster';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:toggle */
     case Toggle = 'withicons-clay:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:toggle-right */
+    case ToggleRight = 'withicons-clay:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:toilet */
     case Toilet = 'withicons-clay:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tornado */
     case Tornado = 'withicons-clay:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tractor */
+    case Tractor = 'withicons-clay:tractor';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:traffic-cone */
     case TrafficCone = 'withicons-clay:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:train */
     case Train = 'withicons-clay:train';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tram-front */
+    case TramFront = 'withicons-clay:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trash */
     case Trash = 'withicons-clay:trash';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trash-2 */
     case Trash_2 = 'withicons-clay:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trash-x */
+    case TrashX = 'withicons-clay:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tree-deciduous */
     case TreeDeciduous = 'withicons-clay:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trending-up */
     case TrendingUp = 'withicons-clay:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trending-up-down */
+    case TrendingUpDown = 'withicons-clay:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:triangle */
     case Triangle = 'withicons-clay:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:truck */
     case Truck = 'withicons-clay:truck';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:trumpet */
+    case Trumpet = 'withicons-clay:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:turtle */
     case Turtle = 'withicons-clay:turtle';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tv */
     case Tv = 'withicons-clay:tv';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:tv-minimal */
+    case TvMinimal = 'withicons-clay:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:type */
     case Type = 'withicons-clay:type';
@@ -2800,11 +3355,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:umbrella */
     case Umbrella = 'withicons-clay:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:umbrella-off */
+    case UmbrellaOff = 'withicons-clay:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:underline */
     case Underline = 'withicons-clay:underline';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:undo */
     case Undo = 'withicons-clay:undo';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:undo-2 */
+    case Undo_2 = 'withicons-clay:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:ungroup */
     case Ungroup = 'withicons-clay:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-heart */
     case UserHeart = 'withicons-clay:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-key */
+    case UserKey = 'withicons-clay:user-key';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-lock */
     case UserLock = 'withicons-clay:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-round */
     case UserRound = 'withicons-clay:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-round-check */
+    case UserRoundCheck = 'withicons-clay:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-round-plus */
+    case UserRoundPlus = 'withicons-clay:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:user-search */
     case UserSearch = 'withicons-clay:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:users-round */
     case UsersRound = 'withicons-clay:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:users-x */
+    case UsersX = 'withicons-clay:users-x';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:utensils */
     case Utensils = 'withicons-clay:utensils';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:utensils-crossed */
     case UtensilsCrossed = 'withicons-clay:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:vacuum */
+    case Vacuum = 'withicons-clay:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:variable */
     case Variable = 'withicons-clay:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:video-plus */
     case VideoPlus = 'withicons-clay:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:violin */
+    case Violin = 'withicons-clay:violin';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:virus */
     case Virus = 'withicons-clay:virus';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:voicemail */
     case Voicemail = 'withicons-clay:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:volcano */
+    case Volcano = 'withicons-clay:volcano';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:volleyball */
     case Volleyball = 'withicons-clay:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:vr-headset */
     case VrHeadset = 'withicons-clay:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:walkie-talkie */
+    case WalkieTalkie = 'withicons-clay:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wallet */
     case Wallet = 'withicons-clay:wallet';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wallet-cards */
     case WalletCards = 'withicons-clay:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wallet-minimal */
+    case WalletMinimal = 'withicons-clay:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wand */
     case Wand = 'withicons-clay:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:water-balloon */
     case WaterBalloon = 'withicons-clay:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:watermelon */
+    case Watermelon = 'withicons-clay:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:waves */
     case Waves = 'withicons-clay:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsClay: string
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:weight */
     case Weight = 'withicons-clay:weight';
 
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:whale */
+    case Whale = 'withicons-clay:whale';
+
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wheat */
     case Wheat = 'withicons-clay:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:whistle */
+    case Whistle = 'withicons-clay:whistle';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:wifi */
     case Wifi = 'withicons-clay:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsClay: string
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:workflow */
     case Workflow = 'withicons-clay:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:worm */
+    case Worm = 'withicons-clay:worm';
 
     /** @see https://icones.js.org/collection/withicons-clay?icon=withicons-clay:worried */
     case Worried = 'withicons-clay:worried';
